@@ -1,0 +1,6 @@
+{
+  "name": "GALA AWARDS",
+  "description": "Plataforma de votaciones anónimas y ceremonia cinematográfica interactiva para organizar galas de premios entre amigos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

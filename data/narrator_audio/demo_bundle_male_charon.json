@@ -1,0 +1,615 @@
+{
+  "voiceId": "male_charon",
+  "scriptHashes": {
+    "demo-cat-1": "dc1349924542813d32b6bdbc",
+    "demo-cat-2": "613ff4b4fdd3def8dc75af20",
+    "demo-cat-3": "b6c62781e17c2bce0b57b089",
+    "demo-cat-4": "ec3c823bd5f97a9a3836c361"
+  },
+  "scriptsByCatId": {
+    "demo-cat-1": {
+      "categoryId": "demo-cat-1",
+      "categoryName": "El más gracioso",
+      "introText": "Buenas noches a todos y bienvenidos a esta Gala de Oro · Edición Amigos. Arrancamos la entrega de premios con una categoría imprescindible, El más gracioso, ese reconocimiento para quien convierte cualquier cena o viaje improvisado en un espectáculo de risas.",
+      "nomineesLeadText": "Vamos a conocer ya a quienes optan a este primer galardón de la noche.",
+      "nomineeLines": [
+        {
+          "name": "Sofía Méndez",
+          "text": "Empezamos con Sofía Méndez."
+        },
+        {
+          "name": "Lucía Serrano",
+          "text": "Seguimos con Lucía Serrano."
+        },
+        {
+          "name": "Marcos Vidal",
+          "text": "También está Marcos Vidal."
+        },
+        {
+          "name": "Hugo Navarro",
+          "text": "Y cerramos con Hugo Navarro."
+        }
+      ],
+      "nomineesOutroText": "Estos son nuestros nominados, pero solamente uno de ellos se llevará el reconocimiento esta noche.",
+      "suspenseText": "Ha llegado la hora de la verdad. Redoble de tambores, porque el premio a El más gracioso es para...",
+      "winnerText": "¡Marcos Vidal! ¡Enhorabuena, Marcos! Fuerte ese aplauso.",
+      "reasonsText": "Y escuchen lo que han dejado escrito de forma anónima sobre ti en las votaciones: dicen que eres capaz de hacer que nos duela la tripa de reír hasta en la sala de espera del aeropuerto, que tu imitación improvisada del camarero de la cena de verano ya es patrimonio del grupo y que tienes la respuesta perfecta en menos de medio segundo para cualquier situación.",
+      "closingText": "Disfruta muchísimo de este premio, Marcos. Y nosotros nos preparamos ya para cambiar de tercio y fijarnos en el estilo de la sala, porque enseguida vamos con Mejor outfit de gala.",
+      "manuallyEdited": false,
+      "isOutdated": false,
+      "resultsLocked": false,
+      "clips": [
+        {
+          "clipKey": "intro",
+          "categoryId": "demo-cat-1",
+          "phase": "intro",
+          "nomineeIndex": -1,
+          "text": "Buenas noches a todos y bienvenidos a esta Gala de Oro · Edición Amigos. Arrancamos la entrega de premios con una categoría imprescindible, El más gracioso, ese reconocimiento para quien convierte cualquier cena o viaje improvisado en un espectáculo de risas.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_2479c818ab022c7597f6192d80c016e4.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominees_lead",
+          "categoryId": "demo-cat-1",
+          "phase": "nominees_lead",
+          "nomineeIndex": -1,
+          "text": "Vamos a conocer ya a quienes optan a este primer galardón de la noche.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_941df93d8377a0355cc93366cc40720b.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_0",
+          "categoryId": "demo-cat-1",
+          "phase": "nominee",
+          "nomineeIndex": 0,
+          "text": "Empezamos con Sofía Méndez.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_4f01c3812f15f25d62313315bccfe51a.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_1",
+          "categoryId": "demo-cat-1",
+          "phase": "nominee",
+          "nomineeIndex": 1,
+          "text": "Seguimos con Lucía Serrano.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_2c3da44d27542c2bdb49b0b0958a21d5.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_2",
+          "categoryId": "demo-cat-1",
+          "phase": "nominee",
+          "nomineeIndex": 2,
+          "text": "También está Marcos Vidal.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_3f695bff38fe7e1a5a3f8e78d2e717e1.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_3",
+          "categoryId": "demo-cat-1",
+          "phase": "nominee",
+          "nomineeIndex": 3,
+          "text": "Y cerramos con Hugo Navarro.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_216e7d342cddad170cc56168a9a9f509.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominees_outro",
+          "categoryId": "demo-cat-1",
+          "phase": "nominees_outro",
+          "nomineeIndex": -1,
+          "text": "Estos son nuestros nominados, pero solamente uno de ellos se llevará el reconocimiento esta noche.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_d8e60ca5d532ac6ee98f774d42727446.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "suspense",
+          "categoryId": "demo-cat-1",
+          "phase": "suspense",
+          "nomineeIndex": -1,
+          "text": "Ha llegado la hora de la verdad. Redoble de tambores, porque el premio a El más gracioso es para...",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_bd9afee3a3789215117488be89e6c2db.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "winner",
+          "categoryId": "demo-cat-1",
+          "phase": "winner",
+          "nomineeIndex": -1,
+          "text": "¡Marcos Vidal! ¡Enhorabuena, Marcos! Fuerte ese aplauso.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_849b49bc1b954c7aa6e7f7d4f0af9765.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "reasons",
+          "categoryId": "demo-cat-1",
+          "phase": "reasons",
+          "nomineeIndex": -1,
+          "text": "Y escuchen lo que han dejado escrito de forma anónima sobre ti en las votaciones: dicen que eres capaz de hacer que nos duela la tripa de reír hasta en la sala de espera del aeropuerto, que tu imitación improvisada del camarero de la cena de verano ya es patrimonio del grupo y que tienes la respuesta perfecta en menos de medio segundo para cualquier situación.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_4896bee00e1f90eb7d9670fab94c79e3.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "closing",
+          "categoryId": "demo-cat-1",
+          "phase": "closing",
+          "nomineeIndex": -1,
+          "text": "Disfruta muchísimo de este premio, Marcos. Y nosotros nos preparamos ya para cambiar de tercio y fijarnos en el estilo de la sala, porque enseguida vamos con Mejor outfit de gala.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_bb8d9aa11bb0ab35764c842d06b98760.wav",
+          "status": "ready"
+        }
+      ]
+    },
+    "demo-cat-2": {
+      "categoryId": "demo-cat-2",
+      "categoryName": "Mejor outfit de gala",
+      "introText": "Seguimos avanzando en esta Gala de Oro, Edición Amigos, con nuestra segunda categoría de la noche. Es el turno de celebrar la elegancia, la presencia y ese estilismo digno de alfombra roja con el premio al Mejor outfit de gala.",
+      "nomineesLeadText": "Estos son los nombres que más miradas han acaparado.",
+      "nomineeLines": [
+        {
+          "name": "Diego Cortés",
+          "text": "Diego Cortés."
+        },
+        {
+          "name": "Elena Ruiz",
+          "text": "También, Elena Ruiz."
+        },
+        {
+          "name": "Sofía Méndez",
+          "text": "Sofía Méndez."
+        },
+        {
+          "name": "Marcos Vidal",
+          "text": "Marcos Vidal."
+        },
+        {
+          "name": "Lucía Serrano",
+          "text": "Lucía Serrano."
+        },
+        {
+          "name": "Pablo Torres",
+          "text": "Y por último, Pablo Torres."
+        }
+      ],
+      "nomineesOutroText": "Estos son nuestros nominados, pero solamente uno de ellos se llevará el reconocimiento esta noche.",
+      "suspenseText": "Ya tengo el nombre aquí delante. El premio al Mejor outfit de gala es para...",
+      "winnerText": "¡Lucía Serrano! ¡Enhorabuena, Lucía, qué pedazo de aplauso!",
+      "reasonsText": "Y atención a lo que han dejado dicho sobre ti de forma anónima: aseguran que apareciste como si acabaras de bajar del festival de Cannes y dejaste al resto en chándal, y destacan que combinas cualquier detalle como una estilista profesional sin perder tu toque personal.",
+      "closingText": "Disfruta muchísimo de este reconocimiento, Lucía. Mientras terminan los aplausos, vamos preparando el ambiente porque lo siguiente que nos espera es descubrir quién se lleva el premio a Alma de la fiesta.",
+      "manuallyEdited": false,
+      "isOutdated": false,
+      "resultsLocked": false,
+      "clips": [
+        {
+          "clipKey": "intro",
+          "categoryId": "demo-cat-2",
+          "phase": "intro",
+          "nomineeIndex": -1,
+          "text": "Seguimos avanzando en esta Gala de Oro, Edición Amigos, con nuestra segunda categoría de la noche. Es el turno de celebrar la elegancia, la presencia y ese estilismo digno de alfombra roja con el premio al Mejor outfit de gala.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_b5030cb6304ea036c6febc7dd8e17288.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominees_lead",
+          "categoryId": "demo-cat-2",
+          "phase": "nominees_lead",
+          "nomineeIndex": -1,
+          "text": "Estos son los nombres que más miradas han acaparado.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_aaa26111348844a66a4abd3f0268b3ec.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_0",
+          "categoryId": "demo-cat-2",
+          "phase": "nominee",
+          "nomineeIndex": 0,
+          "text": "Diego Cortés.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_e3fdadbe570869120334ec4d279fdba8.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_1",
+          "categoryId": "demo-cat-2",
+          "phase": "nominee",
+          "nomineeIndex": 1,
+          "text": "También, Elena Ruiz.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_b6d361c4b6a12dc54c8b6ff87129b654.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_2",
+          "categoryId": "demo-cat-2",
+          "phase": "nominee",
+          "nomineeIndex": 2,
+          "text": "Sofía Méndez.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_f5ff33352f11ee4bcc7d49745e9b7c95.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_3",
+          "categoryId": "demo-cat-2",
+          "phase": "nominee",
+          "nomineeIndex": 3,
+          "text": "Marcos Vidal.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_7e079f29f0c644a4e0953d7a5bc590cb.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_4",
+          "categoryId": "demo-cat-2",
+          "phase": "nominee",
+          "nomineeIndex": 4,
+          "text": "Lucía Serrano.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_e034686396eefb430637d25b95cf0f76.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_5",
+          "categoryId": "demo-cat-2",
+          "phase": "nominee",
+          "nomineeIndex": 5,
+          "text": "Y por último, Pablo Torres.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_8db9a67616ab1331a5769d7ccbb17802.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominees_outro",
+          "categoryId": "demo-cat-2",
+          "phase": "nominees_outro",
+          "nomineeIndex": -1,
+          "text": "Estos son nuestros nominados, pero solamente uno de ellos se llevará el reconocimiento esta noche.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_d8e60ca5d532ac6ee98f774d42727446.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "suspense",
+          "categoryId": "demo-cat-2",
+          "phase": "suspense",
+          "nomineeIndex": -1,
+          "text": "Ya tengo el nombre aquí delante. El premio al Mejor outfit de gala es para...",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_0946cea168e4a2e0e47f9f4206ff71fb.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "winner",
+          "categoryId": "demo-cat-2",
+          "phase": "winner",
+          "nomineeIndex": -1,
+          "text": "¡Lucía Serrano! ¡Enhorabuena, Lucía, qué pedazo de aplauso!",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_96cc4734e31c7732744068bb3eb28fe6.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "reasons",
+          "categoryId": "demo-cat-2",
+          "phase": "reasons",
+          "nomineeIndex": -1,
+          "text": "Y atención a lo que han dejado dicho sobre ti de forma anónima: aseguran que apareciste como si acabaras de bajar del festival de Cannes y dejaste al resto en chándal, y destacan que combinas cualquier detalle como una estilista profesional sin perder tu toque personal.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_4aa022599346c376b9906ad7bd71cd36.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "closing",
+          "categoryId": "demo-cat-2",
+          "phase": "closing",
+          "nomineeIndex": -1,
+          "text": "Disfruta muchísimo de este reconocimiento, Lucía. Mientras terminan los aplausos, vamos preparando el ambiente porque lo siguiente que nos espera es descubrir quién se lleva el premio a Alma de la fiesta.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_c424325e82ff2eb52d4efa8a03fa46c3.wav",
+          "status": "ready"
+        }
+      ]
+    },
+    "demo-cat-3": {
+      "categoryId": "demo-cat-3",
+      "categoryName": "Alma de la fiesta",
+      "introText": "Es el turno de presentar el premio a Alma de la fiesta. Sin su energía la noche no tendría banda sonora ni momentos épicos hasta el amanecer.",
+      "nomineesLeadText": "Los nominados en esta categoría son...",
+      "nomineeLines": [
+        {
+          "name": "Hugo Navarro",
+          "text": "Hugo Navarro."
+        },
+        {
+          "name": "Lucía Serrano",
+          "text": "Lucía Serrano."
+        },
+        {
+          "name": "Diego Cortés",
+          "text": "Diego Cortés."
+        },
+        {
+          "name": "Sofía Méndez",
+          "text": "Sofía Méndez."
+        },
+        {
+          "name": "Marcos Vidal",
+          "text": "Marcos Vidal."
+        }
+      ],
+      "nomineesOutroText": "Estos son nuestros nominados. Pero solamente uno de ellos se llevará el reconocimiento esta noche.",
+      "suspenseText": "Todo decidido en las votaciones. El galardón a Alma de la fiesta se lo lleva...",
+      "winnerText": "¡Por unanimidad absoluta! ¡¡¡Diego Cortés!!! ¡Enhorabuena!",
+      "reasonsText": "Quienes han votado por este premio han dejado estos motivos: Si él no dice que ya es hora de irse, nadie se mueve de la pista de baile. Convirtió una reunión tranquila de martes en el mejor cumpleaños del año.",
+      "closingText": "Muchas felicidades de nuevo. Qué bonito momento acabamos de vivir. Pasamos ahora a nuestra siguiente categoría.",
+      "manuallyEdited": false,
+      "isOutdated": false,
+      "resultsLocked": false,
+      "clips": [
+        {
+          "clipKey": "intro",
+          "categoryId": "demo-cat-3",
+          "phase": "intro",
+          "nomineeIndex": -1,
+          "text": "Es el turno de presentar el premio a Alma de la fiesta. Sin su energía la noche no tendría banda sonora ni momentos épicos hasta el amanecer.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_1c87175a4bb726dc6987383d6922efce.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominees_lead",
+          "categoryId": "demo-cat-3",
+          "phase": "nominees_lead",
+          "nomineeIndex": -1,
+          "text": "Los nominados en esta categoría son...",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_3c6e351e8d639cfec90442e2557243d1.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_0",
+          "categoryId": "demo-cat-3",
+          "phase": "nominee",
+          "nomineeIndex": 0,
+          "text": "Hugo Navarro.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_551c9d65f866f0edefe14a54d46dc215.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_1",
+          "categoryId": "demo-cat-3",
+          "phase": "nominee",
+          "nomineeIndex": 1,
+          "text": "Lucía Serrano.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_e034686396eefb430637d25b95cf0f76.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_2",
+          "categoryId": "demo-cat-3",
+          "phase": "nominee",
+          "nomineeIndex": 2,
+          "text": "Diego Cortés.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_e3fdadbe570869120334ec4d279fdba8.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_3",
+          "categoryId": "demo-cat-3",
+          "phase": "nominee",
+          "nomineeIndex": 3,
+          "text": "Sofía Méndez.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_f5ff33352f11ee4bcc7d49745e9b7c95.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_4",
+          "categoryId": "demo-cat-3",
+          "phase": "nominee",
+          "nomineeIndex": 4,
+          "text": "Marcos Vidal.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_7e079f29f0c644a4e0953d7a5bc590cb.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominees_outro",
+          "categoryId": "demo-cat-3",
+          "phase": "nominees_outro",
+          "nomineeIndex": -1,
+          "text": "Estos son nuestros nominados. Pero solamente uno de ellos se llevará el reconocimiento esta noche.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_91c6b615e1f3e1bf39004d14f6cd1bff.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "suspense",
+          "categoryId": "demo-cat-3",
+          "phase": "suspense",
+          "nomineeIndex": -1,
+          "text": "Todo decidido en las votaciones. El galardón a Alma de la fiesta se lo lleva...",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_d65039fc01225366fabd74835c5a20c0.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "winner",
+          "categoryId": "demo-cat-3",
+          "phase": "winner",
+          "nomineeIndex": -1,
+          "text": "¡Por unanimidad absoluta! ¡¡¡Diego Cortés!!! ¡Enhorabuena!",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_2dea71d4198cb7d090d0c6026749dc47.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "reasons",
+          "categoryId": "demo-cat-3",
+          "phase": "reasons",
+          "nomineeIndex": -1,
+          "text": "Quienes han votado por este premio han dejado estos motivos: Si él no dice que ya es hora de irse, nadie se mueve de la pista de baile. Convirtió una reunión tranquila de martes en el mejor cumpleaños del año.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_73bcc723232d9d79381171b6c3a4ac0d.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "closing",
+          "categoryId": "demo-cat-3",
+          "phase": "closing",
+          "nomineeIndex": -1,
+          "text": "Muchas felicidades de nuevo. Qué bonito momento acabamos de vivir. Pasamos ahora a nuestra siguiente categoría.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_c3f5ed42e3296372fdf09814627f4852.wav",
+          "status": "ready"
+        }
+      ]
+    },
+    "demo-cat-4": {
+      "categoryId": "demo-cat-4",
+      "categoryName": "Anécdota del año",
+      "introText": "Subimos la emoción en la sala para anunciar Anécdota del año. La historia que se repetirá en cada reunión del grupo durante los próximos diez años.",
+      "nomineesLeadText": "Los nominados en esta categoría son...",
+      "nomineeLines": [
+        {
+          "name": "Hugo Navarro",
+          "text": "Hugo Navarro."
+        },
+        {
+          "name": "Marcos Vidal",
+          "text": "Marcos Vidal."
+        },
+        {
+          "name": "Lucía Serrano",
+          "text": "Lucía Serrano."
+        }
+      ],
+      "nomineesOutroText": "Estos son nuestros nominados. Pero solamente uno de ellos se llevará el reconocimiento esta noche.",
+      "suspenseText": "Y el premio a Anécdota del año es para...",
+      "winnerText": "¡Tenemos empate oficial! ¡¡¡Marcos Vidal y Lucía Serrano!!! ¡Muchísimas felicidades a los dos!",
+      "reasonsText": "Quienes han votado por este premio han dejado estos motivos: Coger el ferry equivocado y acabar en la otra isla cenando con desconocidos es historia pura.",
+      "closingText": "¡Qué gran broche final para nuestra gala! Enhorabuena a todos los premiados y gracias por acompañarnos esta noche.",
+      "manuallyEdited": false,
+      "isOutdated": false,
+      "resultsLocked": false,
+      "clips": [
+        {
+          "clipKey": "intro",
+          "categoryId": "demo-cat-4",
+          "phase": "intro",
+          "nomineeIndex": -1,
+          "text": "Subimos la emoción en la sala para anunciar Anécdota del año. La historia que se repetirá en cada reunión del grupo durante los próximos diez años.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_687b38b12c7ae4b915ba767ada1db648.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominees_lead",
+          "categoryId": "demo-cat-4",
+          "phase": "nominees_lead",
+          "nomineeIndex": -1,
+          "text": "Los nominados en esta categoría son...",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_3c6e351e8d639cfec90442e2557243d1.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_0",
+          "categoryId": "demo-cat-4",
+          "phase": "nominee",
+          "nomineeIndex": 0,
+          "text": "Hugo Navarro.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_551c9d65f866f0edefe14a54d46dc215.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_1",
+          "categoryId": "demo-cat-4",
+          "phase": "nominee",
+          "nomineeIndex": 1,
+          "text": "Marcos Vidal.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_7e079f29f0c644a4e0953d7a5bc590cb.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominee_2",
+          "categoryId": "demo-cat-4",
+          "phase": "nominee",
+          "nomineeIndex": 2,
+          "text": "Lucía Serrano.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_e034686396eefb430637d25b95cf0f76.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "nominees_outro",
+          "categoryId": "demo-cat-4",
+          "phase": "nominees_outro",
+          "nomineeIndex": -1,
+          "text": "Estos son nuestros nominados. Pero solamente uno de ellos se llevará el reconocimiento esta noche.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_91c6b615e1f3e1bf39004d14f6cd1bff.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "suspense",
+          "categoryId": "demo-cat-4",
+          "phase": "suspense",
+          "nomineeIndex": -1,
+          "text": "Y el premio a Anécdota del año es para...",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_4a9bc0b0fee399f893d45ff93c2abe71.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "winner",
+          "categoryId": "demo-cat-4",
+          "phase": "winner",
+          "nomineeIndex": -1,
+          "text": "¡Tenemos empate oficial! ¡¡¡Marcos Vidal y Lucía Serrano!!! ¡Muchísimas felicidades a los dos!",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_ae4fb1299aee1a0de7abb3b091ba7b7d.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "reasons",
+          "categoryId": "demo-cat-4",
+          "phase": "reasons",
+          "nomineeIndex": -1,
+          "text": "Quienes han votado por este premio han dejado estos motivos: Coger el ferry equivocado y acabar en la otra isla cenando con desconocidos es historia pura.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_5ea472143605ccd5e3760354f225b992.wav",
+          "status": "ready"
+        },
+        {
+          "clipKey": "closing",
+          "categoryId": "demo-cat-4",
+          "phase": "closing",
+          "nomineeIndex": -1,
+          "text": "¡Qué gran broche final para nuestra gala! Enhorabuena a todos los premiados y gracias por acompañarnos esta noche.",
+          "voiceId": "male_charon",
+          "audioUrl": "/api/narrator-audio/gala_9698bd20cc3eea654b5fa5d86b2d80db.wav",
+          "status": "ready"
+        }
+      ]
+    }
+  }
+}
