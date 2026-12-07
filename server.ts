@@ -15,8 +15,10 @@ import {
   DEFAULT_TRANSITION_PHRASES,
 } from './server/db.ts';
 import {
+  ANON_SESSION_DAYS,
   attachAuth,
   clearSessionCookie,
+  extractTokenFromRequest,
   computeAnonymousVoterToken,
   createSession,
   hashPassword,
@@ -207,6 +209,46 @@ app.post('/api/uploads', requireAuth, (req: AuthenticatedRequest, res: Response)
 });
 
 // ================= AUTH & INVITES =================
+
+// Acceso anónimo: cada navegador recibe una identidad automática (sin correo ni contraseña).
+// Todos los visitantes pueden crear galas propias y unirse a otras con un código.
+const anonCreationLog = new Map<string, number[]>();
+function allowAnonCreation(ip: string): boolean {
+  const now = Date.now();
+  const recent = (anonCreationLog.get(ip) || []).filter((t) => now - t < 60 * 60 * 1000);
+  if (recent.length >= 60) {
+    anonCreationLog.set(ip, recent);
+    return false;
+  }
+  recent.push(now);
+  anonCreationLog.set(ip, recent);
+  return true;
+}
+
+app.post('/api/auth/anonymous', (req: AuthenticatedRequest, res: Response) => {
+  if (req.user) {
+    res.json({ user: req.user, token: extractTokenFromRequest(req) });
+    return;
+  }
+  const ip = req.ip || 'unknown';
+  if (!allowAnonCreation(ip)) {
+    res.status(429).json({ error: 'Demasiados accesos nuevos desde tu red. Inténtalo más tarde.' });
+    return;
+  }
+  const userId = crypto.randomUUID();
+  const now = new Date().toISOString();
+  const email = `anon-${userId}@anonimo.invalid`;
+  const pwHash = hashPassword(crypto.randomBytes(32).toString('hex'));
+  db.prepare(
+    'INSERT INTO users (id, email, display_name, photo_url, password_hash, role, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)'
+  ).run(userId, email, 'Invitado', '', pwHash, 'admin', now);
+  const session = createSession(userId, ANON_SESSION_DAYS);
+  setSessionCookie(res, req, session.token, ANON_SESSION_DAYS);
+  res.status(201).json({
+    user: { id: userId, email, displayName: 'Invitado', photoUrl: '', role: 'admin' },
+    token: session.token,
+  });
+});
 
 app.get('/api/auth/me', (req: AuthenticatedRequest, res: Response) => {
   if (!req.user) {
@@ -534,6 +576,22 @@ app.post('/api/auth/join-gala', requireAuth, (req: AuthenticatedRequest, res: Re
     return;
   }
 
+  const requestedName = cleanString(req.body?.displayName, 80);
+  if (requestedName) {
+    if (requestedName.length < 2) {
+      res.status(400).json({ error: 'Introduce tu nombre (mínimo 2 caracteres).' });
+      return;
+    }
+    if (requestedName !== req.user.displayName) {
+      db.prepare('UPDATE users SET display_name = ? WHERE id = ?').run(requestedName, req.user.id);
+      db.prepare('UPDATE participants SET name = ? WHERE registered_user_id = ?').run(
+        requestedName,
+        req.user.id
+      );
+      req.user.displayName = requestedName;
+    }
+  }
+
   const participant = db
     .prepare('SELECT * FROM participants WHERE invite_code = ?')
     .get(code) as Record<string, unknown> | undefined;
@@ -612,7 +670,7 @@ app.post('/api/auth/join-gala', requireAuth, (req: AuthenticatedRequest, res: Re
     ).run(crypto.randomUUID(), galaId, req.user.id, participantId, code, now);
   }
 
-  res.json({ ok: true, galaId });
+  res.json({ ok: true, galaId, user: req.user, token: extractTokenFromRequest(req) });
 });
 
 // Update user profile (name + optional photo or revert to initials) and sync across linked participants/nominees
